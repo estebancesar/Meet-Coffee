@@ -1,0 +1,283 @@
+* { /*reseteo de estilos, es decir, eliminar los estilos por defecto del navegador*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    background-color: #454343;
+    color: #fff;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a {/* esto es para eliminar el subrayado de los enlaces y cambiar el color a blanco*/
+    text-decoration: none;
+    color: #fff;
+}
+
+nav {
+    width: 1370px;
+    display: flex;
+    align-items: center;
+    margin: 0 128px;
+}
+
+.hero {
+    width: 100%;
+    height: 422px;
+    
+    background-image: url("../img/bg-hero.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    /* hace que los elementos queden en fila */
+    display: flex;
+    /* coloca los elementos uno debajo del otro */
+    flex-direction: column;
+    /* centre los elementos, depende del display flex*/
+    justify-content: center;
+    /* alinea los items al final del contenedor */
+    align-items: flex-end;
+    /* padding agrega espacios internos*/
+    padding-right: 150px;
+    color: white;
+}
+
+.hero h1 {
+    font-family: "Open Sans", sans-serif;
+    font-size: 60px;
+    font-weight: 800;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.hero h3 {
+    font-family: "Open Sans", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    text-align: right;
+    color: white;
+}
+
+.ubicacion {
+    width: 100%;
+    height: 830px;
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.ubicacion img {
+    width: 415px;
+}
+
+.ubicacion h2 {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.ubicacion p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 25px;
+    text-align: center;
+    max-width: 800px;
+}
+
+.charla {
+    width: 100%;
+    height: 463px;
+    background-color: #a44522;
+    display: flex;
+    /* es el espacio que hay entre la imagen y el texto, se recominda utilizar gap que margin-left ya que mueve solo 1 elemento y no todos h3, h4 etc */
+    gap: 40px;
+    /*coloca los elementos en fila de izquieda a derecha*/
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.charla img {
+    width: 312px;
+    height: 294px;
+    /* no es necesario ya que ocupe flex y row en el .charla
+    margin-bottom: 0;*/
+}
+
+.charla h3, .charla h4, .charla p, .charla span {
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    text-align: left;
+    /*margen de separcion entre el texto y la imagen , es mejor usar gap ya que no mueve todos elementos en caso de modificaciones futuras*/
+    /*margin-left: 40px;*/
+}
+
+.charla h3 {
+    font-size: 45px;
+    font-weight: 700;
+}
+.charla h4 {
+    font-size: 33px;
+    font-weight: 400;
+}
+
+.charla span {
+    font-size: 20px;
+}
+.charla p {
+    font-size: 25px;
+    max-width: 706px;
+}
+.eventos {
+    width: 100%;
+    height: 830px;
+
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.eventos h2 {/*titulo de eventos anteriores*/
+    font-family: 'Open Sans', sans-serif;
+    font-size: 45px;
+    width: 700px;
+    color: black;
+    text-align: center;
+}
+
+.eventos-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.evento{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.evento img {
+    width: 415px;
+    
+}
+
+.evento h3 {
+    font-family: "Open Sans", sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    color: black;
+    text-align: center;
+}
+
+.evento-1 {
+    width: 100%;
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 40px;
+    padding: 80px 0;
+}
+
+.evento-1 h1 {
+    width: 1085px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+    color: black;
+    text-align: left;
+}
+
+.evento-1 img {
+    width: 1085px;
+    border-radius: 5px;
+}
+
+.evento-1 p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 25px;
+    text-align: left;
+    max-width: 800px;
+    
+}
+
+.evento-1 h2 {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+section {
+    width: 1370px;
+}
+
+nav ul {
+    display: flex;
+    gap: 57px;
+}
+
+nav ul li {
+    /*elimina los puntos de la lista y los convierte en una fila*/
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+main {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    width: 100%;
+    height: 170px;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-iconos {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-iconos a img {
+    width: 40px;
+}
+
+footer p {
+
+    font-family: "Open Sans", sans-serif;
+    font-size: 20px;
+    color: white;
+
+}
